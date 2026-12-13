@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep the professional presentation as a single-page site at `/`, with in-page section anchors, because the content is one continuous introduction and contact journey.
+- Use semantic visual tokens in `src/styles.css` and CDN asset pointer JSON imports for the PDF's original photographs, to preserve the brand without storing media binaries in the repository.
+- Contact and plan buttons open WhatsApp with contextual messages; do not imply an appointment is confirmed or collect personal data on this site.
