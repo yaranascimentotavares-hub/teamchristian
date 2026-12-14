@@ -32,4 +32,5 @@ use the editor.
 ## Project architecture
 - Keep the professional presentation as a single-page site at `/`, with in-page section anchors, because the content is one continuous introduction and contact journey.
 - Use semantic visual tokens in `src/styles.css` and CDN asset pointer JSON imports for the PDF's original photographs, to preserve the brand without storing media binaries in the repository.
-- Contact and plan buttons open WhatsApp with contextual messages; do not imply an appointment is confirmed or collect personal data on this site.
+- Contact and plan consultation buttons open WhatsApp; the payment section uses a static, amount-free BR Code and manual bank verification, never marks a payment or reservation confirmed.
+- Keep Pix encoding and CRC in `src/lib/pix.ts` with tests; render the local QR only after the owner supplies the mandatory receiver city, without external QR services.
